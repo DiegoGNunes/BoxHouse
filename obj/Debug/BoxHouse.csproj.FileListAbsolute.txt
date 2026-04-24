@@ -1,0 +1,12 @@
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\bin\Debug\BoxHouse.exe.config
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\bin\Debug\BoxHouse.exe
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\bin\Debug\BoxHouse.pdb
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\obj\Debug\BoxHouse.csproj.AssemblyReference.cache
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\obj\Debug\BoxHouse.Form1.resources
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\obj\Debug\BoxHouse.FormClientes.resources
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\obj\Debug\BoxHouse.FormVendas.resources
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\obj\Debug\BoxHouse.Properties.Resources.resources
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\obj\Debug\BoxHouse.csproj.GenerateResource.cache
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\obj\Debug\BoxHouse.csproj.CoreCompileInputs.cache
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\obj\Debug\BoxHouse.exe
+C:\Users\diego.gnunes\source\repos\BoxHouse\BoxHouse\obj\Debug\BoxHouse.pdb
